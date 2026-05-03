@@ -1,0 +1,34 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+# .terraform.lock.hcl NO se ignora: debe commitearse para fijar versiones del provider
+
+# Terragrunt cache
+.terragrunt-cache/
+
+# Variables con secrets
+*.tfvars
+!*.tfvars.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+
+# Variables de entorno locales (.env.example sí se commitea)
+.env*
+!.env.example
